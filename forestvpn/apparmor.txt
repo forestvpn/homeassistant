@@ -1,0 +1,47 @@
+#include <tunables/global>
+
+profile forestvpn flags=(attach_disconnected,mediate_deleted) {
+  #include <abstractions/base>
+
+  # The tunnel, its routes and the device network's firewall rules.
+  capability net_admin,
+  # Not granted. The kernel asks for it before net_admin when fv marks its own sockets; this keeps the log quiet.
+  deny capability net_raw,
+  network,
+  # The host network shows the host's abstract sockets (rpcbind, systemd's buses). The unix rules below are meant to keep
+  # them unreachable, but on HAOS 18.4 they stop nothing (measured: its parser does not load this control, and a
+  # connection to a host socket is made). They stay for later systems.
+  # The stop comes from outside, so a signal may be received from anyone. The Supervisor renames the profile, hence the
+  # variable.
+  signal (receive),
+  signal (send) peer=@{profile_name},
+  unix (create, bind, listen, accept, getattr, getopt, setopt, shutdown),
+  unix (connect, send, receive) peer=(label=@{profile_name}),
+
+  # Docker's init (the app keeps `init: true`), the script and the tools it and fv run.
+  /sbin/docker-init rix,
+  /run.sh rix,
+  /fv rix,
+  /bin/** rix,
+  /sbin/** rix,
+  /usr/bin/** rix,
+  /usr/sbin/** rix,
+  /lib/** mr,
+  /usr/lib/** mr,
+  /usr/share/** r,
+  /etc/** r,
+
+  # State (/data), RAM files and the control sockets.
+  /data/ rw,
+  /data/** rwk,
+  /tmp/ rw,
+  /tmp/** rwk,
+  /run/ rw,
+  /run/** rwk,
+  /var/run/** rwk,
+
+  /dev/net/tun rw,
+  @{PROC}/ r,
+  @{PROC}/** r,
+  /sys/** r,
+}

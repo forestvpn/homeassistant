@@ -1,0 +1,12 @@
+configuration:
+  signin_key:
+    name: Sign-in key
+    description: >-
+      Optional. A key made in the ForestVPN console joins this Home Assistant to your account with no code to type.
+      It is removed from this field once it was used. Leave it empty to link with the code shown in the Log tab.
+  home_networks:
+    name: Home networks
+    description: >-
+      Optional. Home networks to reach while you are away, like 192.168.1.0/24 (with a 0 at the end). Allow the request
+      on your phone.
+      Empty shares only Home Assistant.
