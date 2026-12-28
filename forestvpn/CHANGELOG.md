@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- The ForestVPN engine inside is now version 0.36.0, with all repairs since 0.33.0. There is nothing new to set up.
+
 ## 0.1.0
 
 First version.

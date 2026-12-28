@@ -1,7 +1,7 @@
 # test.sh compares the whole file: a new key, a new right included, fails there.
 name: ForestVPN
 slug: forestvpn
-version: "0.1.0"
+version: "0.1.1"
 description: Reach Home Assistant from your own phone and computer, with no open router port.
 url: https://fvpn.net/help/home-assistant/
 image: suquant/fvpn-homeassistant

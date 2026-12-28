@@ -55,39 +55,39 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 MIT- or workspace-licensed crates written for this repo that also end up in the shipped binary (own code, not third-party — listed for completeness, not because clause 2 requires it):
 
 
-- `forestvpn-disco` 0.33.0 — UNLICENSED
-- `forestvpn-exitnat` 0.33.0 — MIT
-- `forestvpn-frame` 0.33.0 — MIT
-- `forestvpn-link` 0.33.0 — BSD-3-Clause
-- `forestvpn-log` 0.33.0 — MIT
-- `forestvpn-magicdns` 0.33.0 — MIT
-- `forestvpn-meet` 0.33.0 — MIT
-- `forestvpn-multihop` 0.33.0 — MIT
-- `forestvpn-netdiag` 0.33.0 — MIT
-- `forestvpn-netstack` 0.33.0 — UNLICENSED
-- `forestvpn-portmap` 0.33.0 — UNLICENSED
-- `forestvpn-pq` 0.33.0 — BSD-3-Clause
-- `forestvpn-quantum` 0.22.0 — BSD-3-Clause
-- `forestvpn-relay` 0.33.0 — MIT
-- `forestvpn-route` 0.33.0 — UNLICENSED
-- `fv` 0.33.0 — UNLICENSED
-- `fvpn-ask` 0.33.0 — UNLICENSED
-- `fvpn-bridge-wire` 0.33.0 — UNLICENSED
-- `fvpn-client` 0.33.0 — UNLICENSED
-- `fvpn-ech` 0.33.0 — UNLICENSED
-- `fvpn-ech-core` 0.33.0 — UNLICENSED
-- `fvpn-engine` 0.33.0 — UNLICENSED
-- `fvpn-engine-host` 0.33.0 — UNLICENSED
-- `fvpn-mesh` 0.33.0 — UNLICENSED
-- `fvpn-mesh-runtime` 0.33.0 — UNLICENSED
-- `fvpn-netlist` 0.33.0 — UNLICENSED
-- `fvpn-places` 0.33.0 — UNLICENSED
-- `fvpn-qlink` 0.33.0 — UNLICENSED
-- `fvpn-session` 0.33.0 — UNLICENSED
-- `fvpn-sock` 0.33.0 — UNLICENSED
-- `fvpn-strategy` 0.33.0 — BSD-3-Clause
-- `fvpn-ticket` 0.33.0 — UNLICENSED
-- `fvpn-wire` 0.33.0 — UNLICENSED
+- `forestvpn-disco` 0.36.0 — UNLICENSED
+- `forestvpn-exitnat` 0.36.0 — MIT
+- `forestvpn-frame` 0.36.0 — MIT
+- `forestvpn-link` 0.36.0 — BSD-3-Clause
+- `forestvpn-log` 0.36.0 — MIT
+- `forestvpn-magicdns` 0.36.0 — MIT
+- `forestvpn-meet` 0.36.0 — MIT
+- `forestvpn-multihop` 0.36.0 — MIT
+- `forestvpn-netdiag` 0.36.0 — MIT
+- `forestvpn-netstack` 0.36.0 — UNLICENSED
+- `forestvpn-portmap` 0.36.0 — UNLICENSED
+- `forestvpn-pq` 0.36.0 — BSD-3-Clause
+- `forestvpn-quantum` 0.25.0 — BSD-3-Clause
+- `forestvpn-relay` 0.36.0 — MIT
+- `forestvpn-route` 0.36.0 — UNLICENSED
+- `fv` 0.36.0 — UNLICENSED
+- `fvpn-ask` 0.36.0 — UNLICENSED
+- `fvpn-bridge-wire` 0.36.0 — UNLICENSED
+- `fvpn-client` 0.36.0 — UNLICENSED
+- `fvpn-ech` 0.36.0 — UNLICENSED
+- `fvpn-ech-core` 0.36.0 — UNLICENSED
+- `fvpn-engine` 0.36.0 — UNLICENSED
+- `fvpn-engine-host` 0.36.0 — UNLICENSED
+- `fvpn-mesh` 0.36.0 — UNLICENSED
+- `fvpn-mesh-runtime` 0.36.0 — UNLICENSED
+- `fvpn-netlist` 0.36.0 — UNLICENSED
+- `fvpn-places` 0.36.0 — UNLICENSED
+- `fvpn-qlink` 0.36.0 — UNLICENSED
+- `fvpn-session` 0.36.0 — UNLICENSED
+- `fvpn-sock` 0.36.0 — UNLICENSED
+- `fvpn-strategy` 0.36.0 — BSD-3-Clause
+- `fvpn-ticket` 0.36.0 — UNLICENSED
+- `fvpn-wire` 0.36.0 — UNLICENSED
 
 ## Third-party dependencies (254 crates)
 
@@ -9902,7 +9902,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 </details>
 
-### curve25519-dalek 5.0.0
+### curve25519-dalek 5.1.0
 License: `BSD-3-Clause`  
 Source: https://github.com/dalek-cryptography/curve25519-dalek/tree/main/curve25519-dalek
 
@@ -9911,6 +9911,7 @@ Source: https://github.com/dalek-cryptography/curve25519-dalek/tree/main/curve25
 ```
 Copyright (c) 2016-2021 isis agora lovecruft. All rights reserved.
 Copyright (c) 2016-2021 Henry de Valence. All rights reserved.
+Copyright (c) 2025-2026 The Beneficial AI Foundation. All rights reserved.
 
 Redistribution and use in source and binary forms, with or without
 modification, are permitted provided that the following conditions are
@@ -13185,7 +13186,7 @@ limitations under the License.
 ```
 </details>
 
-### etherparse 0.21.0
+### etherparse 0.21.2
 License: `MIT OR Apache-2.0`  
 Source: https://github.com/JulianSchmid/etherparse
 
@@ -13855,7 +13856,7 @@ limitations under the License.
 ```
 </details>
 
-### form_urlencoded 1.2.2
+### form_urlencoded 1.2.3
 License: `MIT OR Apache-2.0`  
 Source: https://github.com/servo/rust-url
 
@@ -27008,7 +27009,7 @@ limitations under the License.
 ```
 </details>
 
-### pin-project-lite 0.2.17
+### pin-project-lite 0.2.19
 License: `Apache-2.0 OR MIT`  
 Source: https://github.com/taiki-e/pin-project-lite
 
@@ -32748,7 +32749,7 @@ limitations under the License.
 ```
 </details>
 
-### serde 1.0.229
+### serde 1.0.230
 License: `MIT OR Apache-2.0`  
 Source: https://github.com/serde-rs/serde
 
@@ -32963,7 +32964,7 @@ END OF TERMS AND CONDITIONS
 ```
 </details>
 
-### serde_core 1.0.229
+### serde_core 1.0.230
 License: `MIT OR Apache-2.0`  
 Source: https://github.com/serde-rs/serde
 
@@ -33178,7 +33179,7 @@ END OF TERMS AND CONDITIONS
 ```
 </details>
 
-### serde_derive 1.0.229
+### serde_derive 1.0.230
 License: `MIT OR Apache-2.0`  
 Source: https://github.com/serde-rs/serde
 
@@ -33393,7 +33394,7 @@ END OF TERMS AND CONDITIONS
 ```
 </details>
 
-### serde_json 1.0.154
+### serde_json 1.0.157
 License: `MIT OR Apache-2.0`  
 Source: https://github.com/serde-rs/json
 
@@ -40631,7 +40632,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 ```
 </details>
 
-### url 2.5.8
+### url 2.5.9
 License: `MIT OR Apache-2.0`  
 Source: https://github.com/servo/rust-url
 
