@@ -73,9 +73,24 @@ If you tap **Refuse**, the app does not ask again, also after a restart. To be a
 
 To stop sharing, empty the list, press **Save** and restart the app.
 
+When you add or change the list, your devices are also offered the names of printers, TVs and shared folders on the
+first network of the list this machine is in, under a name of its own that ends in `.home.arpa`. The same
+**Allow** covers both.
+
+A DNS program that listens on every address of this machine (the Dnsmasq app does by default) and this offer of names
+do not go together. If one listens already, the app offers no names, and the log says so. Your home network is shared as
+before. If you add one later and it says that port 53 is in use, empty the list, press **Save** and restart this app
+first. After you remove that other program, the names come back once home_networks is saved anew: empty the list,
+press **Save**, restart the app, type the network again, press **Save**, restart, and tap **Allow** again.
+
 **After you get a new router, or move the box,** the app stops sharing. This protects the network the box is now in. To
 share again: empty the list, press **Save**, restart the app, type the network again, press **Save**, restart, and tap
 **Allow** again. In the new place, any change of the list shares it again, so empty it first.
+
+### What can be opened here (`show_list`, optional)
+
+On (the default): your other devices see what they can open on this machine. Off: they see no list, and what runs here
+keeps running.
 
 ## What the app is allowed to do, and why
 

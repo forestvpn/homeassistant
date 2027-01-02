@@ -9,4 +9,10 @@ configuration:
     description: >-
       Optional. Home networks to reach while you are away, like 192.168.1.0/24 (with a 0 at the end). Allow the request
       on your phone.
-      Empty shares only Home Assistant.
+      Empty shares only Home Assistant. The names of the devices at home are not offered beside a DNS program that
+      listens on every address of this machine.
+  show_list:
+    name: Show my other devices what they can open here
+    description: >-
+      Every device signed in to your account sees this list, your family's too, and so does whoever uses it. Turned
+      off, your devices see no list, and what runs here keeps running.

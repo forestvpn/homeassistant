@@ -1,7 +1,7 @@
 # test.sh compares the whole file: a new key, a new right included, fails there.
 name: ForestVPN
 slug: forestvpn
-version: "0.1.1"
+version: "0.2.0"
 description: Reach Home Assistant from your own phone and computer, with no open router port.
 url: https://fvpn.net/help/home-assistant/
 image: suquant/fvpn-homeassistant
@@ -15,7 +15,9 @@ tmpfs: true
 timeout: 30
 options:
   home_networks: []
+  show_list: true
 schema:
   signin_key: password?
+  show_list: bool?
   home_networks:
     - "match(^([0-9]{1,3}\\.){3}[0-9]{1,3}/([89]|[12][0-9]|3[0-2])$)"
